@@ -6,6 +6,7 @@
 
 **Pups** is a simple yet fun image browser that lets you explore random dog pictures fetched from the internet.
 With a clean UI and offline saving support, it’s built to be lightweight, smooth, and enjoyable for dog lovers 🐾.
+You can download the pups.apk and install on your android phone 
 
 ---
 
